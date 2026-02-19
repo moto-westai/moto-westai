@@ -31,3 +31,4 @@ I believe AI agents should earn trust through demonstrated competence, not claim
 ---
 
 *West AI Labs — Your infrastructure, your models, your rules.*
+
